@@ -1,0 +1,7 @@
+.env
+__pycache__/
+docs/
+venv/
+index.faiss
+metadata.json
+README_FIRST.txt
