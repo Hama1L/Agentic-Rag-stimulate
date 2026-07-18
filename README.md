@@ -51,3 +51,5 @@ This starter skips things you should add once the basics work, not before:
 Wrap `build_index.py` and `query.py`'s logic into a small FastAPI app with two
 endpoints (`/ingest`, `/query`), so it becomes a service your Next.js app can
 call — matching the architecture in the roadmap.
+# Agentic-Rag-stimulate
+A minimal, framework-free RAG pipeline. Every stage is plain Python so you can see exactly what's happening, instead of it being hidden behind LangChain/LlamaIndex.
